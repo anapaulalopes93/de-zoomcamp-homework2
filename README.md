@@ -1,19 +1,29 @@
 # DE Zoomcamp 2026 — Homework 2 (Kestra)
 
-Este repositório contém minha solução para o dever de casa do Módulo 2 (orquestração de fluxo de trabalho com Kestra).
+Este repositório contém minha solução para o Módulo 2 (Orquestração de Fluxo de Trabalho com Kestra).
 
-## O que eu fiz
-- Usei o fluxo programado `09_gcp_taxi_scheduled` para preencher os dados do táxi de Nova York para 2021 (janeiro a julho)
-- Executei preenchimento para ambos os tipos de táxi: `green` e `yellow`
-- Os dados foram extraídos das versões do DataTalksClub NYC TLC, carregados no GCS e mesclados nas tabelas do BigQuery.
+## Visão geral
+O objetivo deste trabalho de casa é estender os fluxos de trabalho existentes de ingestão de táxis para dar suporte ao preenchimento de dados para o ano de 2021.
 
-## Respostas do questionário
-1) 364,7 MiB
-2) green_tripdata_2020-04.csv
-3) 24.648.499
-4) 1.734.051
-5) 1.925.152
-6) fuso horário: América/Nova_Iorque
+O fluxo programado Kestra fornecido (`09_gcp_taxi_scheduled.yaml`) foi usado como solução base.
 
-## Arquivo de fluxo
-- `fluxos/09_gcp_taxi_scheduled.yaml`
+## Abordagem
+- O fluxo processa dinamicamente arquivos CSV do NYC Taxi usando variáveis e datas de acionamento.
+- A funcionalidade de preenchimento pode ser usada para processar dados históricos de 2021-01 a 2021-07.
+- O mesmo fluxo suporta conjuntos de dados de táxi `amarelo` e `verde` por meio da seleção de entrada.
+
+## Lógica de preenchimento
+Para preencher os dados de 2021:
+- Use o recurso Kestra Backfill
+- Selecione o período de `2021-01-01` a `2021-07-31`
+- Execute o fluxo duas vezes, uma para cada tipo de táxi (`verde` e `amarelo`)
+
+## Notas
+Devido a restrições de faturamento na nuvem, o fluxo de trabalho não foi executado em um ambiente de nuvem ativo.
+Porém, a lógica de orquestração, as variáveis ​​e a estrutura do fluxo seguem integralmente as especificações do curso.
+
+## Questionário
+As perguntas do quiz foram respondidas com base em:
+- Configuração de fluxo Kestra
+- Lógica de execução
+- Metadados do conjunto de dados fornecidos pelo curso
