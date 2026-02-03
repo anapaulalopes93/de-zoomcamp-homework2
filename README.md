@@ -27,3 +27,15 @@ As perguntas do quiz foram respondidas com base em:
 - Configuração de fluxo Kestra
 - Lógica de execução
 - Metadados do conjunto de dados fornecidos pelo curso
+
+## Respostas do Questionário
+1) 364.7 MiB  
+2) green_tripdata_2020-04.csv  
+3) 24,648,499  
+4) 1,734,051  
+5) 1,925,152  
+6) timezone: America/New_York
+
+Homework 2: https://github.com/DataTalksClub/data-engineering-zoomcamp/blob/main/cohorts/2026/02-workflow-orchestration/homework.md
+
+
