@@ -1,4 +1,4 @@
-# DE Zoomcamp 2026 — Homework 2 (Kestra)
+# Data Engineering Zoomcamp 2026 — Homework 2 (Kestra)
 
 Este repositório contém minha solução para o Módulo 2 (Orquestração de Fluxo de Trabalho com Kestra).
 
